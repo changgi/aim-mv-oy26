@@ -1,6 +1,10 @@
 {
   "desktop": {
     "title": "define:AiM CHART — 송창기 뮤직비디오 1~10호 · 132곡 쇼케이스",
+    "canonical": "https://oy-mv.archives.ai.kr/",
+    "ogUrl": "https://oy-mv.archives.ai.kr/",
+    "ogImage": "https://oy-mv.archives.ai.kr/og.png",
+    "jsonLdUrl": "https://oy-mv.archives.ai.kr/",
     "h1": 1,
     "h2": 6,
     "sw": 1440,
@@ -30,10 +34,14 @@
     "trackModalOpen": true,
     "floorSwitch": true,
     "faqOpen": true,
-    "copyStatus": "링크를 복사했습니다 — https://changgi.github.io/aim-mv-oy26/"
+    "copyStatus": "링크를 복사했습니다 — https://oy-mv.archives.ai.kr/"
   },
   "mobile": {
     "title": "define:AiM CHART — 송창기 뮤직비디오 1~10호 · 132곡 쇼케이스",
+    "canonical": "https://oy-mv.archives.ai.kr/",
+    "ogUrl": "https://oy-mv.archives.ai.kr/",
+    "ogImage": "https://oy-mv.archives.ai.kr/og.png",
+    "jsonLdUrl": "https://oy-mv.archives.ai.kr/",
     "h1": 1,
     "h2": 6,
     "sw": 390,
@@ -63,6 +71,6 @@
     "trackModalOpen": true,
     "floorSwitch": true,
     "faqOpen": true,
-    "copyStatus": "링크를 복사했습니다 — https://changgi.github.io/aim-mv-oy26/"
+    "copyStatus": "링크를 복사했습니다 — https://oy-mv.archives.ai.kr/"
   }
 }
